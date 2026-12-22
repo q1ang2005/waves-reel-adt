@@ -62,3 +62,4 @@ Adopt one habit from day one: set the left and right tape speeds slightly apart 
 Waves Reel Adt is a product of Waves Audio. Abbey Road and Automatic Double Tracking are referenced as historical and technical terms only. All trademarks belong to their respective owners.
 
 <!-- m:f44430ce9e -->
+
